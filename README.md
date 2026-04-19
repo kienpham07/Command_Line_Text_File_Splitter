@@ -1,4 +1,4 @@
-# COP 3540 - Project 6: Command Line Text File Splitter
+# Command Line Text File Splitter
 
 ## Overview
 
@@ -20,7 +20,7 @@ gcc project6.c -o splitter
 ./splitter <input_filename> <max_lines_per_chunk>
 ```
 
-Example on Window:
+Example on Windows:
 
 ```bash
 gcc main.c project6.c -o a.exe
@@ -48,10 +48,41 @@ This produces:
 - `4` = failed to create an output chunk file
 - `0` = success
 
-## Notes
+## Side Note
 
 - The program counts a line on detection of `\n` inside the read buffer.
 - If the final chunk has fewer than requested lines, it still writes the partial chunk.
 - Output filenames are automatically generated as `<number>.chunk.txt`.
 
-![alt text](image.png)
+## Example of input and output
+
+`Input`:
+`tolkien.txt`
+The wind sweeps through the quiet woods,
+And whispers secrets to the pines,
+Where shadows dance in ancient hoods,
+And moonlight traces silver lines.
+
+The river murmurs in the dark,
+A gentle song of times long past,
+While fireflies ignite a spark,
+That fades into the night at last.
+So rests the world in peaceful sleep,
+While silent stars their vigil keep.
+
+`Output`:
+`1.chunk.text`
+The wind sweeps through the quiet woods,
+And whispers secrets to the pines,
+Where shadows dance in ancient hoods,
+And moonlight traces silver lines.
+
+The river murmurs in the dark,
+
+`2.chunk.text`
+A gentle song of times long past,
+While fireflies ignite a spark,
+That fades into the night at last.
+So rests the world in peaceful sleep,
+While silent stars their vigil keep.
+
